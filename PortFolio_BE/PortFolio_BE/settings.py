@@ -204,7 +204,7 @@ else:
 # -----------------------------------------------------------------------------
 CORS_ALLOWED_ORIGINS = env_list(
     "CORS_ALLOWED_ORIGINS",
-    "http://localhost:3000,http://127.0.0.1:3000,https://react-portfolio-new-y91w.onrender.com",
+    "http://localhost:3000,http://127.0.0.1:3000,https://react-portfolio-new-y91w.onrender.com","https://haridev.tech",
 )
 CORS_ALLOW_ALL_ORIGINS = env_bool("CORS_ALLOW_ALL_ORIGINS", False)
 CSRF_TRUSTED_ORIGINS = env_list("CSRF_TRUSTED_ORIGINS", "https://*.onrender.com")
